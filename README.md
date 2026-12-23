@@ -1,4 +1,4 @@
-# Warcraft III clásico · R36S Max
+# Warcraft III clásico · R36S
 
 ![Dani Warforge III](warcraft-iii.webp)
 
@@ -6,9 +6,13 @@
 
 > Necesitas **tu propia copia original de Warcraft III clásico para Windows 1.27b (1.27.1.7085)**. El adaptador de Dani incluye el motor y sus bibliotecas. Los datos del juego, mapas y vídeos los aportas tú.
 
-## Tienda oficial y compatibilidad
+## Compatibilidad y compra
 
-[Warcraft III: Reforged en Battle.net](https://shop.battle.net/product/warcraft-3-reforged) es la edición actual. Este adaptador requiere los archivos de **Warcraft III clásico 1.27b**. No se ha confirmado que la compra de Reforged incluya esa versión. Antes de comprar, comprueba con Blizzard si puedes obtener los MPQ de la edición clásica indicada.
+**Sistemas compatibles** · dArkOSRE, dArkOSClone, dArkOSEN y ArkOSClone.
+
+Adquiere [Warcraft III en Battle.net](https://shop.battle.net/product/warcraft-3-reforged).
+
+**Versión requerida para el port** · Warcraft III clásico para Windows 1.27b (1.27.1.7085).
 
 ## Instalación
 
@@ -42,7 +46,7 @@ Las campañas están en los MPQ. Al detectar los dos archivos de la expansión, 
 | Start + arriba / abajo | Guardado rápido / carga rápida |
 | L3 / Select + Start | Mostrar u ocultar FPS / salir |
 
-Más combinaciones en `warcraft3/CONTROLES R36MAX.txt`.
+Encontrarás la lista completa de controles en la carpeta `warcraft3/`.
 
 ## Cómo se hizo el port
 
@@ -56,7 +60,7 @@ El ZIP contiene los avisos `warcraft3/LICENSE` (MIT) y `COPYING.LGPLv2.1`, adem�
 
 ## Rendimiento documentado
 
-Pruebas del paquete en **R36S Max · RK3326 · dArkOS4Clone · 720 × 720 con sombras**. Son mediciones por escena.
+Mediciones del paquete en RK3326 a 720 × 720 con sombras. Son mediciones por escena.
 
 | Escena | FPS | Mediana |
 | --- | ---: | ---: |
@@ -65,7 +69,7 @@ Pruebas del paquete en **R36S Max · RK3326 · dArkOS4Clone · 720 × 720 con so
 | La Fundación de Durotar, The Frozen Throne | 33,7–50,5 | 38,9 |
 | Cinemáticas IntroX y HumanOp | 55–60 | — |
 
-Quedan por validar la R36S estándar, otros firmwares y las misiones avanzadas de campaña.
+Quedan por validar las misiones avanzadas de campaña.
 
 ## Si no arranca
 
