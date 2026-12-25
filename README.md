@@ -6,6 +6,20 @@
 
 > Necesitas **tu propia copia original de Warcraft III clásico para Windows 1.27b (1.27.1.7085)**. El adaptador de Dani incluye el motor y sus bibliotecas. Los datos del juego, mapas y vídeos los aportas tú.
 
+## Código del adaptador
+
+[Explorar el código en GitHub](src/) · [Warcraft III.sh](src/Warcraft%20III.sh)
+
+El lanzador comprueba los archivos de la instalación de PC. También puedes revisar la configuración de gráficos, memoria y bibliotecas.
+
+- [memory-session.sh](src/warcraft3/compat/memory-session.sh)
+- [native-graphics.sh](src/warcraft3/compat/native-graphics.sh)
+- [portcompat.sh](src/warcraft3/compat/portcompat.sh)
+- [portlibs.sh](src/warcraft3/compat/portlibs.sh)
+- [port_clocks.py](src/warcraft3/port_clocks.py)
+
+La carpeta `src/` reúne los archivos de código disponibles en el paquete de distribución. Es una publicación parcial. Faltan componentes para recompilar el port completo desde cero. Para jugar, descarga el ZIP de [Releases](https://github.com/Riosporteador124/warcraft-iii-r36s/releases/latest) y usa tu propia copia del juego.
+
 ## Compatibilidad y compra
 
 **Sistemas compatibles** · dArkOSRE, dArkOSClone, dArkOSEN y ArkOSClone.
