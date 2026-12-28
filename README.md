@@ -83,14 +83,7 @@ El ZIP contiene los avisos `warcraft3/LICENSE` (MIT) y `COPYING.LGPLv2.1`, adem�
 
 ## Rendimiento documentado
 
-Mediciones del paquete en RK3326 a 720 × 720 con sombras. Son mediciones por escena.
-
-| Escena | FPS | Mediana |
-| --- | ---: | ---: |
-| Islas del Eco, exploración | 29,2–49,0 | 44,0 |
-| Human01, Reign of Chaos | 25,6–45,5 | 39,0 |
-| La Fundación de Durotar, The Frozen Throne | 33,7–50,5 | 38,9 |
-| Cinemáticas IntroX y HumanOp | 55–60 | — |
+**≈ 38,9 FPS estimados** en RK3326 a 720 × 720 con sombras activadas. El rendimiento varía con la carga gráfica.
 
 Quedan por validar las misiones avanzadas de campaña.
 
