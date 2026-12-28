@@ -1,12 +1,21 @@
-# Warcraft III clásico · R36S
+<h1 align="center">Warcraft III</h1>
+<p align="center"><strong>Port por Dani · R36S</strong><br>PC · ≈ 38,9 FPS estimados</p>
+<p align="center">
+  <a href="https://github.com/Riosporteador124/warcraft-iii-r36s/releases/tag/r36s-2026-12-23"><img src="warcraft-iii.webp" width="760" alt="Dani Warforge III"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Riosporteador124/warcraft-iii-r36s/releases/download/r36s-2026-12-23/warcraft-iii-r36s.zip"><img src="https://img.shields.io/badge/Descargar_port-ZIP-c81f35?style=for-the-badge" alt="Descargar port en ZIP"></a>
+  <a href="https://riosporteador124.github.io/ports-by-dani/#ports"><img src="https://img.shields.io/badge/Ports_by_Dani-Catálogo-24292f?style=for-the-badge" alt="Catálogo de Ports by Dani"></a>
+</p>
+<p align="center"><a href="#instalación">Instalación</a> · <a href="#controles">Controles</a> · <a href="#si-no-arranca">Ayuda</a> · <a href="https://github.com/Riosporteador124/warcraft-iii-r36s/releases/tag/r36s-2026-12-23">Ver release</a></p>
 
-![Dani Warforge III](warcraft-iii.webp)
+**Sistemas compatibles según Dani** · dArkOSClone · ArkOSClone · dArkOSRE · dArkOSEN · DavOS
 
-**[Descargar warcraft-iii-r36s.zip · 24,6 MiB](https://github.com/Riosporteador124/warcraft-iii-r36s/releases/download/r36s-2026-12-23/warcraft-iii-r36s.zip)** · [Releases](https://github.com/Riosporteador124/warcraft-iii-r36s/releases) · [SHA-256](SHA256SUMS.txt)
+ZIP · 24,6 MiB · [SHA-256](SHA256SUMS.txt)
 
-> Necesitas **tu propia copia original de Warcraft III clásico para Windows 1.27b (1.27.1.7085)**. El adaptador de Dani incluye el motor y sus bibliotecas. Los datos del juego, mapas y vídeos los aportas tú.
+> Necesitas **tu propia copia original de Warcraft III clásico para Windows 1.27b (1.27.1.7085)**. El port de Dani incluye el motor y sus bibliotecas. Los datos del juego, mapas y vídeos los aportas tú.
 
-## Código del adaptador
+## Código del port
 
 [Explorar el código en GitHub](src/) · [Warcraft III.sh](src/Warcraft%20III.sh)
 
@@ -88,3 +97,7 @@ Quedan por validar las misiones avanzadas de campaña.
 ## Si no arranca
 
 Comprueba que exista `ports/warcraft3/gamedata/war3.mpq` y que el parche sea de la misma edición. Si faltan mapas personalizados, revisa la carpeta `Maps/`. Conserva `warcraft3/state/` al actualizar y consulta `warcraft3/log.txt` para diagnosticar el inicio.
+
+## Créditos y licencias
+
+Port para Linux ARM por **Dani**. Los derechos del juego y sus recursos corresponden a sus autores. Cada componente de terceros conserva su licencia. Consulta los avisos incluidos en la descarga.
