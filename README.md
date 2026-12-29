@@ -1,4 +1,4 @@
-<h1 align="center">Warcraft III</h1>
+<h1 align="center">Warcraft III para R36S</h1>
 <p align="center"><strong>Port por Dani · R36S</strong><br>PC · ≈ 38,9 FPS estimados</p>
 <p align="center">
   <a href="https://github.com/Riosporteador124/warcraft-iii-r36s/releases/tag/r36s-2026-12-23"><img src="warcraft-iii.webp" width="760" alt="Dani Warforge III"></a>
@@ -94,3 +94,7 @@ Comprueba que exista `ports/warcraft3/gamedata/war3.mpq` y que el parche sea de 
 ## Créditos y licencias
 
 Port para Linux ARM por **Dani**. Los derechos del juego y sus recursos corresponden a sus autores. Cada componente de terceros conserva su licencia. Consulta los avisos incluidos en la descarga.
+
+## Más ports para R36S
+
+Explora el [índice de Ports by Dani](https://github.com/Riosporteador124/ports-by-dani#juegos) para encontrar otros juegos de PC para Linux ARM y consultar sus requisitos.
